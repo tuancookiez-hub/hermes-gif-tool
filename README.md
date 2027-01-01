@@ -1,5 +1,10 @@
 # GIF Tool
 
+[![MIT License](https://img.shields.io/github/license/tuancookiez-hub/hermes-gif-tool)](LICENSE)
+[![Python](https://img.shields.io/github/languages/top/tuancookiez-hub/hermes-gif-tool)](https://www.python.org/)
+[![Hermes plugin](https://img.shields.io/badge/Hermes-plugin-7C3AED)](https://github.com/NousResearch/hermes-agent)
+[![Last commit](https://img.shields.io/github/last-commit/tuancookiez-hub/hermes-gif-tool/main)](https://github.com/tuancookiez-hub/hermes-gif-tool/commits/main)
+
 Show, edit and compress GIFs inside Hermes Agent.
 
 GIFs are the one format every chat app plays and nobody can easily edit, and they are huge. GIF Tool
